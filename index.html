@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Baja autoestima académica</title>
+<style>
+:root{--bg:#f3f7f4;--card:#fff;--ink:#1d2b2a;--mut:#5b6b69;--a:#1f7a6d;--b:#f2b441;--c:#e4572e;--line:#d5e1dc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14201f;--card:#1d2d2b;--ink:#eaf3f0;--mut:#a3b8b3;--a:#4fc3b0;--b:#f2b441;--c:#ff8a65;--line:#2f4642}}
+:root[data-theme="dark"]{--bg:#14201f;--card:#1d2d2b;--ink:#eaf3f0;--mut:#a3b8b3;--a:#4fc3b0;--b:#f2b441;--c:#ff8a65;--line:#2f4642}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+h1,h2,h3,button,nav{font-family:"Trebuchet MS",Verdana,sans-serif}
+header{padding:36px 20px 20px;max-width:860px;margin:auto}
+h1{font-size:clamp(28px,6vw,46px);line-height:1.1;margin:0 0 8px}
+h1 span{display:inline-block;animation:sube 2.4s ease-in-out infinite alternate}
+@keyframes sube{to{transform:translateY(-8px);color:var(--a)}}
+@media(prefers-reduced-motion:reduce){h1 span{animation:none}}
+nav{display:flex;gap:6px;flex-wrap:wrap;max-width:860px;margin:auto;padding:0 20px}
+nav button,.btn{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:9px 14px;border-radius:999px;font-size:15px;cursor:pointer}
+nav button[aria-selected=true]{background:var(--a);border-color:var(--a);color:#fff}
+button:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+main{max-width:860px;margin:18px auto 50px;padding:0 20px}
+section{display:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+section.on{display:block}
+h2{margin-top:0}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.tile{border:2px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;background:var(--bg);text-align:left;color:var(--ink);font:inherit}
+.tile b{font-family:"Trebuchet MS",sans-serif;display:block;color:var(--a)}
+.tile p{margin:6px 0 0;display:none;font-size:15px}.tile.open p{display:block}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:11px 14px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}
+.opt.ok{border-color:var(--a);background:color-mix(in srgb,var(--a) 22%,var(--bg))}
+.opt.no{border-color:var(--c);background:color-mix(in srgb,var(--c) 22%,var(--bg))}
+.fb{min-height:28px;color:var(--mut);font-size:15px}
+.bar{height:12px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--a);transition:width .5s}
+.go{background:var(--a);color:#fff;border:0;padding:10px 18px;border-radius:999px;font-size:15px;cursor:pointer;margin-top:8px}
+.card3d{perspective:800px;height:130px;margin:8px 0;cursor:pointer}
+.in{position:relative;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.card3d.flip .in{transform:rotateY(180deg)}
+.f,.k{position:absolute;inset:0;backface-visibility:hidden;border-radius:12px;padding:14px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:16px}
+.f{background:var(--c);color:#fff}.k{background:var(--a);color:#fff;transform:rotateY(180deg)}
+.sl{width:100%;accent-color:var(--a)}
+</style>
+</head>
+<body>
+<header>
+<h1>Baja autoestima <span>académica</span></h1>
+<p>Recurso educativo interactivo: qué es, por qué ocurre y cómo superarla. Recorre las pestañas en orden.</p>
+</header>
+<nav role="tablist" id="tabs"></nav>
+<main>
+<section id="s0">
+<h2>¿Qué es?</h2>
+<p>La autoestima académica es la valoración que una persona hace de sus propias capacidades como estudiante. Cuando es baja, aparecen pensamientos como «no sirvo para esto» o «los demás entienden más que yo», aunque los resultados digan otra cosa.</p>
+<p>Toca cada tarjeta para descubrir más:</p>
+<div class="grid">
+<button class="tile"><b>Definición</b>Creencia negativa sobre la propia capacidad de aprender.<p>No mide la inteligencia real: mide lo que la persona cree de sí misma.</p></button>
+<button class="tile"><b>Autoeficacia</b>Confianza en poder cumplir una tarea.<p>Concepto de Albert Bandura: creer que puedes influye en cuánto lo intentas.</p></button>
+<button class="tile"><b>Efecto</b>Afecta notas, motivación y salud emocional.<p>Puede llevar a evitar participar, postergar tareas o abandonar los estudios.</p></button>
+</div>
+</section>
+
+<section id="s1">
+<h2>Causas y señales</h2>
+<p>Toca para voltear cada tarjeta:</p>
+<div class="card3d"><div class="in"><div class="f">Comparación constante con compañeros</div><div class="k">Ver solo los logros ajenos hace sentir inferior sin reconocer el propio progreso.</div></div></div>
+<div class="card3d"><div class="in"><div class="f">Críticas o burlas del entorno</div><div class="k">Comentarios de docentes, familia o compañeros pueden convertirse en voz interna.</div></div></div>
+<div class="card3d"><div class="in"><div class="f">Fracasos vividos como identidad</div><div class="k">«Reprobé» se transforma en «soy un fracaso». Un resultado no define a la persona.</div></div></div>
+<div class="card3d"><div class="in"><div class="f">Perfeccionismo y miedo a equivocarse</div><div class="k">Exigirse no fallar nunca bloquea el aprendizaje, que necesita ensayo y error.</div></div></div>
+<h3>Señales frecuentes</h3>
+<p>No levantar la mano, pedir disculpas por preguntar, evitar exámenes, atribuir los éxitos a la suerte, ansiedad antes de evaluarse.</p>
+</section>
+
+<section id="s2">
+<h2>Mide tu confianza hoy</h2>
+<p>Mueve el control: ¿qué tan capaz te sientes de aprobar tu próxima evaluación?</p>
+<input class="sl" type="range" min="0" max="10" value="5" id="sl" aria-label="Nivel de confianza">
+<p><b id="sv">5</b>/10</p>
+<div class="bar"><i id="bar" style="width:50%"></i></div>
+<p id="sm" class="fb"></p>
+<p style="font-size:14px;color:var(--mut)">Actividad reflexiva, no es un test psicológico.</p>
+</section>
+
+<section id="s3">
+<h2>Estrategias para superarla</h2>
+<div class="grid">
+<button class="tile"><b>Reformula tus pensamientos</b>Cambia «no puedo» por «aún no puedo».<p>Escribe la frase negativa y busca una versión realista y amable.</p></button>
+<button class="tile"><b>Metas pequeñas</b>Divide la tarea en pasos alcanzables.<p>Cada paso cumplido refuerza la confianza y reduce la ansiedad.</p></button>
+<button class="tile"><b>Registra tus logros</b>Anota cada día algo que lograste.<p>Un diario de avances demuestra que sí aprendes, aunque lentamente.</p></button>
+<button class="tile"><b>Pide apoyo</b>Docentes, tutores y compañeros ayudan.<p>Preguntar es una estrategia de aprendizaje, no una debilidad.</p></button>
+<button class="tile"><b>Aprende del error</b>El error informa qué ajustar.<p>Revisa en qué fallaste y cambia el método, no tu valor personal.</p></button>
+<button class="tile"><b>Cuida tu bienestar</b>Dormir, moverte y descansar importan.<p>Si el malestar persiste, busca orientación psicológica en tu institución.</p></button>
+</div>
+</section>
+
+<section id="s4">
+<h2>Quiz</h2>
+<div id="q"></div>
+</section>
+
+<section id="s5">
+<h2>Juego: ¿mito o realidad?</h2>
+<p>Puntaje: <b id="gp">0</b> · Ronda <span id="gr">1</span>/5</p>
+<p id="gt" style="font-size:19px"></p>
+<button class="go" id="gm">Mito</button> <button class="go" id="gv" style="background:var(--b);color:#1d2b2a">Realidad</button>
+<p class="fb" id="gf"></p>
+</section>
+</main>
+
+<script>
+var names=["Qué es","Causas","Mi nivel","Estrategias","Quiz","Juego"];
+var nav=document.getElementById("tabs");
+names.forEach(function(n,i){var b=document.createElement("button");b.textContent=n;b.setAttribute("role","tab");b.onclick=function(){show(i)};nav.appendChild(b)});
+function show(i){[].forEach.call(document.querySelectorAll("section"),function(s,j){s.classList.toggle("on",i===j)});[].forEach.call(nav.children,function(b,j){b.setAttribute("aria-selected",i===j)})}
+show(0);
+[].forEach.call(document.querySelectorAll(".tile"),function(t){t.onclick=function(){t.classList.toggle("open")}});
+[].forEach.call(document.querySelectorAll(".card3d"),function(c){c.onclick=function(){c.classList.toggle("flip")}});
+var sl=document.getElementById("sl");
+function sm(){var v=+sl.value;document.getElementById("sv").textContent=v;document.getElementById("bar").style.width=v*10+"%";
+document.getElementById("sm").textContent=v<=3?"Tu confianza está baja hoy. Elige una meta pequeña y pide apoyo; no estás solo/a.":v<=6?"Confianza media. Registrar tus logros puede ayudarte a subirla.":"Buena confianza. Compártela: explicar a otros te ayuda a seguir creciendo."}
+sl.oninput=sm;sm();
+var Q=[["¿Qué es la autoestima académica?",["La nota promedio","La valoración de las propias capacidades como estudiante","El coeficiente intelectual"],1],
+["Si repruebas un examen, lo más sano es pensar…",["«Soy un fracaso»","«Debo ajustar mi método de estudio»","«Nunca aprenderé»"],1],
+["Una señal de baja autoestima académica es…",["Atribuir los éxitos solo a la suerte","Planificar el estudio","Pedir ayuda"],0],
+["¿Qué estrategia ayuda a mejorarla?",["Compararte con todos","Evitar las evaluaciones","Fijar metas pequeñas y registrar logros"],2]];
+var qi=0,qs=0,qd=document.getElementById("q");
+function qr(){if(qi>=Q.length){qd.innerHTML="<h3>Puntaje: "+qs+"/"+Q.length+"</h3><p>"+(qs>=3?"¡Excelente! Dominas el tema.":"Repasa las pestañas y vuelve a intentarlo.")+"</p>";var r=document.createElement("button");r.className="go";r.textContent="Reintentar";r.onclick=function(){qi=0;qs=0;qr()};qd.appendChild(r);return}
+var q=Q[qi];qd.innerHTML="<h3>"+(qi+1)+". "+q[0]+"</h3>";q[1].forEach(function(o,i){var b=document.createElement("button");b.className="opt";b.textContent=o;b.onclick=function(){[].forEach.call(qd.querySelectorAll(".opt"),function(x,j){x.disabled=true;if(j===q[2])x.classList.add("ok")});if(i===q[2])qs++;else b.classList.add("no");var n=document.createElement("button");n.className="go";n.textContent="Siguiente";n.onclick=function(){qi++;qr()};qd.appendChild(n)};qd.appendChild(b)})}
+qr();
+var G=[["Si me cuesta una materia, es que no soy inteligente.",0,"Mito: la dificultad indica que falta práctica o método, no capacidad."],
+["La confianza en uno mismo puede mejorar con práctica.",1,"Realidad: se fortalece con logros pequeños y repetidos."],
+["Los estudiantes con buenas notas nunca dudan de sí mismos.",0,"Mito: muchos con buenas notas también sienten inseguridad."],
+["Pedir ayuda es una forma de aprender mejor.",1,"Realidad: es una estrategia usada por estudiantes exitosos."],
+["Equivocarse demuestra que uno no sirve para estudiar.",0,"Mito: el error es parte natural del aprendizaje."]];
+var gi=0,gs=0;
+function gr(){document.getElementById("gr").textContent=Math.min(gi+1,5);document.getElementById("gt").textContent=gi<5?G[gi][0]:"¡Fin! Puntaje final: "+gs+"/5";document.getElementById("gm").style.display=document.getElementById("gv").style.display=gi<5?"":"none"}
+function ga(v){var g=G[gi];var ok=v===g[1];if(ok)gs++;document.getElementById("gp").textContent=gs;document.getElementById("gf").textContent=(ok?"¡Correcto! ":"Casi. ")+g[2];gi++;setTimeout(gr,1800)}
+document.getElementById("gm").onclick=function(){ga(0)};document.getElementById("gv").onclick=function(){ga(1)};gr();
+</script>
+</body>
+</html>
